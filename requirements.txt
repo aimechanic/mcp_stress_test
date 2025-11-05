@@ -1,0 +1,4 @@
+fastapi>=0.104.0
+uvicorn>=0.24.0
+# Optional: for Redis stream support in mcp_server_with_redis_sse.py
+# redis>=5.0.0
